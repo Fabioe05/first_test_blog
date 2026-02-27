@@ -1,0 +1,38 @@
+body {
+  background-color: #0b0633;
+}
+
+#contenedor {
+  width: 50%;
+  display: flex;
+  margin: auto;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+#primer-texto {
+  color: #ffffff;
+  margin-top: 40px;
+}
+
+#historia {
+  margin: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#texto-historia{
+    color: #ffffff;
+    font-size: 12px;
+}
+
+#image-escudo{
+    width: 150%;
+}
